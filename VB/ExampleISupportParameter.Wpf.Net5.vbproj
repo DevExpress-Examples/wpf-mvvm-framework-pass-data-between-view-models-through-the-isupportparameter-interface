@@ -4,7 +4,8 @@
     <OptionInfer>On</OptionInfer>
     <TargetFramework>net10.0-windows</TargetFramework>
     <OutputType>WinExe</OutputType>
-    <RootNamespace></RootNamespace>
+    <RootNamespace>
+    </RootNamespace>
     <AssemblyName>ExampleISupportParameter</AssemblyName>
     <BaseIntermediateOutputPath>obj.Wpf</BaseIntermediateOutputPath>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
@@ -18,7 +19,6 @@
     <UseWindowsForms>true</UseWindowsForms>
     <UseWPF>true</UseWPF>
     <Platforms>x86;AnyCPU</Platforms>
-    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
   </PropertyGroup>
   <ItemGroup>
